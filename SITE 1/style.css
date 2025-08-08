@@ -1,0 +1,99 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0%;
+    padding: 0%;
+    background-color: whitesmoke;
+    box-sizing: border-box;
+    font-size: medium;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    border: 3px solid rgb(207, 80, 57);
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #eb3333;
+  width:100% ;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 40px;
+}
+
+li a:hover {
+  background-color: #917878;
+}
+
+.box1{
+display: flex;
+justify-self: center;
+margin-top: 4rem;
+
+
+}
+
+img{
+    width: 50%;
+    margin: 7px;
+    border: 3px solid rgb(68, 66, 66);
+    border-radius: 2rem;
+    
+}
+
+.intro{
+    margin-top: 4rem;
+      border: 3px solid rgb(82, 61, 57);
+      border-radius: 2rem;
+      padding: 3 auto;
+}
+
+
+.book h2{
+        margin-top: 4rem;
+      border: 3px solid rgb(226, 65, 33);
+      border-radius: 1em;
+      padding: 4auto;
+}
+
+h1{
+  text-align: center;
+  background-color: rgb(194, 124, 111);
+}
+
+footer {
+  text-align: center;
+  padding: 3px;
+  background-color: rgb(241, 78, 78);
+  color: white;
+  border-radius: 2rem;
+  margin-top: 2rem;
+}
+
+
+figure {
+  border: 1px #cccccc solid;
+  padding: 4px;
+  margin: auto;
+}
+
+figcaption {
+  background-color: black;
+  color: white;
+  font-style: italic;
+  padding: 2px;
+  text-align: center;
+}
